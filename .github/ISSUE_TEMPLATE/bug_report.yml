@@ -1,0 +1,21 @@
+name: Bug report
+description: Something does not work as documented.
+body:
+  - type: textarea
+    attributes:
+      label: Reproduction
+      description: The smallest code that shows the problem.
+      render: swift
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Expected and actual behavior
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Versions
+      description: Package version, Swift version, platform and OS.
+    validations:
+      required: true
